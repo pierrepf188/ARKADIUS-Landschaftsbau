@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Shadow for depth -->
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="4" dy="6" stdDeviation="4" flood-color="#000000" flood-opacity="0.6" />
+    </filter>
+    <linearGradient id="yellowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe066" />
+      <stop offset="100%" stop-color="#ffcc00" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Rounded container representing paving stone texture / granite backing -->
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="#2d2d2d" stroke="#ffcc00" stroke-width="12" filter="url(#shadow)" />
+  
+  <!-- Subtle diagonal pattern matching paving style -->
+  <path d="M16,120 L496,120 M16,240 L496,240 M16,360 L496,360" stroke="#1c1c1c" stroke-width="4" stroke-opacity="0.3" />
+  <path d="M120,16 L120,496 M240,16 L240,496 M360,16 L360,496" stroke="#1c1c1c" stroke-width="4" stroke-opacity="0.3" />
+  
+  <!-- Outer glowing green leaf to symbolize Landschaftsbau (landscaping) -->
+  <path d="M 400,60 C 420,120 380,200 300,240 C 350,180 340,100 300,60 C 310,120 280,180 200,200" fill="none" stroke="#4caf50" stroke-width="8" stroke-linecap="round" stroke-opacity="0.2" />
+
+  <!-- The Bold, Stylized "A" in the center -->
+  <g transform="translate(136, 60) scale(2.4)" filter="url(#shadow)">
+    <path d="M 45,5 L 75,5 L 100,75 L 78,75 L 72,58 L 41,58 L 31,95 L 15,95 Z M 51,46 L 68,46 L 59,25 Z" 
+          fill="url(#yellowGrad)" 
+          stroke="#000000" 
+          stroke-width="8" 
+          stroke-linejoin="miter" 
+          fill-rule="evenodd" />
+  </g>
+
+  <!-- "ARKADIUS" Text below the logo icon -->
+  <text x="256" y="375" text-anchor="middle" 
+        style="font-family: 'Impact', 'Arial Black', sans-serif; font-weight: 900; font-size: 58px; fill: #ffcc00; stroke: #000000; stroke-width: 6px; paint-order: stroke fill; letter-spacing: 0.05em;" 
+        filter="url(#shadow)">
+    ARKADIUS
+  </text>
+  
+  <!-- "LANDSCHAFTSBAU." sub-text below in modern clean caps -->
+  <text x="256" y="425" text-anchor="middle" 
+        style="font-family: 'Inter', 'Helvetica Neue', sans-serif; font-weight: 800; font-size: 24px; fill: #ffffff; letter-spacing: 0.35em;" 
+        filter="url(#shadow)">
+    LANDSCHAFTSBAU.
+  </text>
+</svg>

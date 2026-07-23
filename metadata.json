@@ -1,0 +1,8 @@
+{
+  "name": "Landschaftsbau Website-Planer",
+  "description": "Ein interaktiver Design-Planer und modernes Website-Grundgerüst für Garten- und Landschaftsbauer mit Farbpaletten, modularer Startseite und optimierten Kontakt-Features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
